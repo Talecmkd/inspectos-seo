@@ -92,6 +92,7 @@ class ContentScrubber:
             'unicode_removed': 0,
             'emdashes_replaced': 0,
             'format_control_removed': 0,
+            'ai_phrases_replaced': 0,
         }
 
         # Step 1: Remove specific watermark characters
@@ -307,8 +308,15 @@ def scrub_file(file_path: str, output_path: str = None, verbose: bool = False) -
 
 
 if __name__ == '__main__':
-    # Test the scrubber
-    test_content = """
+    import sys
+
+    if len(sys.argv) > 1:
+        # Scrub the file passed as argument
+        target = sys.argv[1]
+        scrub_file(target, verbose=True)
+    else:
+        # Run built-in test when no argument supplied
+        test_content = """
     This is a test\u200Bcontent with invisible\uFEFF characters.
 
     Here's a sentence with an em-dash—it should be replaced appropriately.
@@ -318,12 +326,12 @@ if __name__ == '__main__':
     Final test: some content\u2060 with word\u00AD joiners and soft\u202F hyphens.
     """
 
-    print("Original content (with invisible chars):")
-    print(repr(test_content))
-    print("\n" + "="*60 + "\n")
+        print("Original content (with invisible chars):")
+        print(repr(test_content))
+        print("\n" + "="*60 + "\n")
 
-    cleaned = scrub_content(test_content, verbose=True)
+        cleaned = scrub_content(test_content, verbose=True)
 
-    print("\n" + "="*60 + "\n")
-    print("Cleaned content:")
-    print(cleaned)
+        print("\n" + "="*60 + "\n")
+        print("Cleaned content:")
+        print(cleaned)

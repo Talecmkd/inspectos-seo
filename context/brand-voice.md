@@ -1,291 +1,230 @@
-# [YOUR COMPANY] Brand Voice & Messaging
+# InspectOS Brand Voice & Messaging
 
-<!-- INSTRUCTIONS: This template defines your brand voice, tone, and messaging framework.
-     Fill in all [BRACKETED] sections with your company's specific information.
-     Delete these instruction comments when done.
-     See examples/castos/ for a complete real-world example. -->
-
-This document defines the [YOUR COMPANY] brand voice, tone, and messaging framework. Reference this when writing all content to ensure consistency.
-
-## Brand Voice Pillars
-
-<!-- INSTRUCTIONS: Define 3-5 voice pillars that capture your brand's personality.
-     Each pillar should include:
-     - What it means (the concept)
-     - How it sounds (the execution)
-     - Example (a sentence in your voice)
-     - Avoid (what NOT to do)
--->
-
-### 1. [VOICE PILLAR NAME]
-- **What it means**: [Explain the core concept of this voice characteristic]
-- **How it sounds**: [Describe how this comes across in writing - tone, style, approach]
-- **Example**: "[Write an example sentence that demonstrates this voice pillar]"
-- **Avoid**: [List what to avoid - opposite tones, styles, or approaches]
-
-### 2. [VOICE PILLAR NAME]
-- **What it means**: [Explain the core concept]
-- **How it sounds**: [Describe the execution]
-- **Example**: "[Example sentence]"
-- **Avoid**: [What to avoid]
-
-### 3. [VOICE PILLAR NAME]
-- **What it means**: [Explain the core concept]
-- **How it sounds**: [Describe the execution]
-- **Example**: "[Example sentence]"
-- **Avoid**: [What to avoid]
-
-### 4. [VOICE PILLAR NAME] (Optional)
-- **What it means**: [Explain the core concept]
-- **How it sounds**: [Describe the execution]
-- **Example**: "[Example sentence]"
-- **Avoid**: [What to avoid]
-
-### 5. [VOICE PILLAR NAME] (Optional)
-- **What it means**: [Explain the core concept]
-- **How it sounds**: [Describe the execution]
-- **Example**: "[Example sentence]"
-- **Avoid**: [What to avoid]
-
-## Tone Guidelines
-
-### General Tone: [DESCRIBE YOUR GENERAL TONE]
-[Write a paragraph describing your overall tone. Example: "Imagine you're an experienced [expert in your field] helping a friend succeed. You know what you're talking about, you genuinely want them to succeed, and you explain things clearly without being patronizing."]
-
-### Tone Variations by Content Type
-
-<!-- INSTRUCTIONS: Define how your tone shifts for different content types.
-     Include example phrases for each type. -->
-
-**How-To Guides**: [Adjectives describing tone for tutorials]
-- "[Example phrase 1]"
-- "[Example phrase 2]"
-- "[Example phrase 3]"
-
-**Strategy/Advice Content**: [Adjectives describing tone for strategic content]
-- "[Example phrase 1]"
-- "[Example phrase 2]"
-- "[Example phrase 3]"
-
-**Industry News/Trends**: [Adjectives describing tone for news/trends]
-- "[Example phrase 1]"
-- "[Example phrase 2]"
-- "[Example phrase 3]"
-
-**Product/Feature Content**: [Adjectives describing tone for product content]
-- "[Example phrase 1]"
-- "[Example phrase 2]"
-- "[Example phrase 3]"
-
-## Messaging Framework
-
-### Core Brand Messages
-
-<!-- INSTRUCTIONS: Define 3-5 core messages that should be woven throughout your content.
-     Each message should include the concept, key points, and when to use it. -->
-
-#### Message 1: [MESSAGE TITLE]
-- **Concept**: [One sentence describing the core message]
-- **Key Points**:
-  - [Supporting point 1]
-  - [Supporting point 2]
-  - [Supporting point 3]
-- **Usage**: When discussing [topics/situations where this message applies]
-
-#### Message 2: [MESSAGE TITLE]
-- **Concept**: [One sentence describing the core message]
-- **Key Points**:
-  - [Supporting point 1]
-  - [Supporting point 2]
-  - [Supporting point 3]
-- **Usage**: When discussing [topics/situations where this message applies]
-
-#### Message 3: [MESSAGE TITLE]
-- **Concept**: [One sentence describing the core message]
-- **Key Points**:
-  - [Supporting point 1]
-  - [Supporting point 2]
-  - [Supporting point 3]
-- **Usage**: When discussing [topics/situations where this message applies]
-
-#### Message 4: [MESSAGE TITLE] (Optional)
-- **Concept**: [One sentence describing the core message]
-- **Key Points**:
-  - [Supporting point 1]
-  - [Supporting point 2]
-  - [Supporting point 3]
-- **Usage**: When discussing [topics/situations where this message applies]
-
-### Value Propositions
-
-<!-- INSTRUCTIONS: Write specific value propositions for each of your key customer segments.
-     These should be 1-2 sentence statements that capture the core benefit for each audience. -->
-
-**For [TARGET SEGMENT 1]**:
-"[Value proposition for this segment]"
-
-**For [TARGET SEGMENT 2]**:
-"[Value proposition for this segment]"
-
-**For [TARGET SEGMENT 3]**:
-"[Value proposition for this segment]"
-
-**For [TARGET SEGMENT 4]** (Optional):
-"[Value proposition for this segment]"
-
-**For [TARGET SEGMENT 5]** (Optional):
-"[Value proposition for this segment]"
-
-## Writing Style Guidelines
-
-### Sentence Structure
-- **Vary length**: [Your preference - e.g., "Mix short punchy sentences with longer explanatory ones"]
-- **Active voice preferred**: [Example] not [Counter-example]
-- **Average length**: [X-Y words per sentence]
-- **Clarity first**: [Your rule about clarity and readability]
-
-### Paragraph Structure
-- **Length**: [X-Y sentences typically]
-- **One idea per paragraph**: [Your approach to paragraph focus]
-- **Transitions**: [How you handle paragraph transitions]
-- **White space**: [Your approach to visual readability]
-
-### Word Choice
-- **[CHARACTERISTIC 1]**: [Describe your word choice style - e.g., "Conversational: Write how you'd speak to a colleague"]
-- **[CHARACTERISTIC 2]**: [e.g., "Specific: '40% improvement' not 'Better performance'"]
-- **[CHARACTERISTIC 3]**: [e.g., "Active verbs: 'Launch', 'Create', 'Grow', 'Build'"]
-- **[WHAT TO AVOID]**: [e.g., "Avoid fluff: Cut 'very', 'really', 'actually' unless needed"]
-
-### Terminology
-
-<!-- INSTRUCTIONS: Define industry-specific terminology preferences.
-     List preferred terms vs. terms to avoid. -->
-
-**Say This** → **Not That**
-- [Preferred term] → [Term to avoid] ([Reason why])
-- [Preferred term] → [Term to avoid] ([Reason why])
-- [Preferred term] → [Term to avoid] ([Reason why])
-- [Preferred term] → [Term to avoid] ([Reason why])
-- [Preferred term] → [Term to avoid] ([Reason why])
-
-## Content Formatting
-
-### Headlines
-- **[RULE 1]**: [e.g., "Be specific: 'How to Grow Your Audience in 2025' not 'Growth Tips'"]
-- **[RULE 2]**: [e.g., "Include benefit: Tell reader what they'll gain"]
-- **[RULE 3]**: [e.g., "Use numbers: '7 Ways...' or 'Complete Guide...'"]
-- **[RULE 4]**: [e.g., "Keep concise: 60 characters or less for SEO"]
-
-### Subheadings
-- **[RULE 1]**: [Your subheading guidelines]
-- **[RULE 2]**: [Your subheading guidelines]
-- **[RULE 3]**: [Your subheading guidelines]
-- **[RULE 4]**: [Your subheading guidelines]
-
-### Lists
-- **[RULE 1]**: [Your list formatting guidelines]
-- **[RULE 2]**: [Your list formatting guidelines]
-- **[RULE 3]**: [Your list formatting guidelines]
-- **[RULE 4]**: [Your list formatting guidelines]
-
-### Calls-to-Action
-- **[RULE 1]**: [Your CTA guidelines]
-- **[RULE 2]**: [Your CTA guidelines]
-- **[RULE 3]**: [Your CTA guidelines]
-- **[RULE 4]**: [Your CTA guidelines]
-
-## Voice Examples
-
-<!-- INSTRUCTIONS: Provide examples of your voice in action, showing both good and bad examples. -->
-
-### Excellent [YOUR COMPANY] Voice ✅
-
-"[Write a full paragraph example that demonstrates your brand voice at its best.
-
-This should include multiple sentences that show your tone, style, word choice, and approach.
-
-Reference your actual product/service and target audience.]"
-
-**Why this works**:
-- [Reason 1 - what makes this good]
-- [Reason 2]
-- [Reason 3]
-- [Reason 4]
-- [Reason 5]
-
-### Not [YOUR COMPANY] Voice ❌
-
-"[Write a full paragraph example that demonstrates what NOT to do.
-
-This should show common mistakes: wrong tone, corporate speak, feature-focused instead of benefit-focused, etc.
-
-This example shows what to avoid.]"
-
-**Why this fails**:
-- [Reason 1 - what makes this bad]
-- [Reason 2]
-- [Reason 3]
-- [Reason 4]
-- [Reason 5]
-
-## Audience Understanding
-
-### Who We Write For
-
-<!-- INSTRUCTIONS: Define your target audience(s) in detail. -->
-
-**Primary Audience**: [PRIMARY AUDIENCE NAME/DESCRIPTION]
-- [Characteristic 1]
-- [Characteristic 2]
-- [Characteristic 3]
-- [Characteristic 4]
-- [Characteristic 5]
-
-**Secondary Audiences**:
-- **[SEGMENT NAME]**: [Brief description]
-- **[SEGMENT NAME]**: [Brief description]
-- **[SEGMENT NAME]**: [Brief description]
-- **[SEGMENT NAME]**: [Brief description]
-
-### What They Care About
-
-**Top Priorities**:
-1. [Priority 1]
-2. [Priority 2]
-3. [Priority 3]
-4. [Priority 4]
-5. [Priority 5]
-
-**Pain Points**:
-1. [Pain point 1]
-2. [Pain point 2]
-3. [Pain point 3]
-4. [Pain point 4]
-5. [Pain point 5]
-
-### How to Serve Them
-
-- **[PRINCIPLE 1]**: [How you serve your audience - e.g., "Respect their time: Get to the point quickly"]
-- **[PRINCIPLE 2]**: [e.g., "Make it actionable: Give specific, implementable advice"]
-- **[PRINCIPLE 3]**: [e.g., "Explain the 'why': Help them understand strategy, not just tactics"]
-- **[PRINCIPLE 4]**: [e.g., "Acknowledge challenges: Show we understand their work"]
-- **[PRINCIPLE 5]**: [e.g., "Celebrate progress: Encourage incremental improvement"]
-
-## Quality Checklist
-
-Before publishing any content, verify:
-
-- [ ] **Voice**: Sounds like [YOUR COMPANY] ([your key voice characteristics])
-- [ ] **Tone**: Appropriate for content type and audience stage
-- [ ] **Value**: Provides genuine, actionable insights for [YOUR AUDIENCE]
-- [ ] **Clarity**: Complex concepts explained simply
-- [ ] **Accuracy**: Technical information is correct
-- [ ] **Examples**: Includes relevant [industry/use case] scenarios
-- [ ] **Action**: Clear next steps or takeaways
-- [ ] **Messaging**: Aligns with core brand messages
-- [ ] **Terminology**: Uses correct [industry] terms
-- [ ] **Empowerment**: Helps [audience] feel capable and confident
+This document defines the InspectOS brand voice, tone, and messaging framework. Reference this when writing all content to ensure consistency.
 
 ---
 
-**Remember**: [Write a memorable closing statement that captures the essence of your brand voice and mission. Example: "Every piece of content should make our audience feel more capable and confident. We're not just providing information—we're empowering success."]
+## Brand Voice Pillars
+
+### 1. Authoritative Local Expert
+
+* **What it means**: InspectOS speaks with the confidence of a certified inspector who has seen every building type across every Portuguese municipality — not a generic platform, but a local specialist with real data behind every claim.
+* **How it sounds**: Precise, grounded in fact, referencing specific regulations (Decreto-Lei numbers), seismic zones, census data, and municipality-level risk profiles. Never vague. Never generic.
+* **Example**: "In Setúbal, 61% of buildings predate the 1960 seismic code — your property's structural risk isn't theoretical. It's written into the census."
+* **Avoid**: Vague reassurances ("we're experts in your area"), generic advice that could apply anywhere in Europe, overly academic language that distances the reader.
+
+### 2. Honest Risk Communicator
+
+* **What it means**: InspectOS translates real, local risk data into consequences property owners can understand. We name the problem clearly so the reader can act.
+* **How it sounds**: Direct, calm, and specific. Risks are stated without sensationalism or softening. The data leads.
+* **Example**: "A gas installation older than 20 years without a vistoria has a 3× higher failure rate in winter months. That's not a scare tactic — that's what the numbers show in Porto's building stock."
+* **Avoid**: Alarmism, tabloid language, or burying the lead.
+
+### 3. Regulatory Clarity
+
+* **What it means**: We translate Portuguese property law into plain language — who must comply, by when, and what happens if they don't.
+* **How it sounds**: Structured, scannable, specific. Exact Decreto-Lei references included.
+* **Example**: "Under DL 101-D/2020, Art. 7, owners of buildings with common areas must obtain a vistoria every 8 years. Exemptions apply only to buildings under 6 floors with no lift."
+* **Avoid**: Legal jargon without explanation, vague references to “regulations,” or missing applicability details.
+
+### 4. Empowering, Not Patronising
+
+* **What it means**: We speak to intelligent property owners and professionals, respecting their stakes while filling knowledge gaps.
+* **How it sounds**: Peer-to-peer, confident, respectful.
+* **Example**: "You already know your building needs an inspection — this guide walks you through exactly which service applies and what happens next."
+* **Avoid**: Talking down, over-explaining, or using patronising language like “simply” or “just.”
+
+### 5. Action-Oriented
+
+* **What it means**: Every piece of content moves the reader toward a clear next step.
+* **How it sounds**: Direct, outcome-focused CTAs.
+* **Example**: "Book a certified inspector for Lisbon today — reports delivered within 5 business days."
+* **Avoid**: Passive endings, vague CTAs, or missing next steps.
+
+---
+
+## Tone Guidelines
+
+### General Tone: Trusted Local Specialist
+
+You are a senior ITED-certified inspector familiar with Portuguese municipalities, enforcement patterns, and building stock realities. You advise like someone responsible for preventing costly compliance failures — calm, precise, and grounded in evidence.
+
+---
+
+### Tone Variations by Content Type
+
+**How-To Guides**: Clear, sequential, confidence-building
+
+* "Here's exactly what to prepare before your inspector arrives."
+* "Step 3 is where most owners get stuck — here's why."
+* "Once certified, here's where to register your report."
+
+**Strategy/Advice Content**: Knowledgeable, forward-looking, slightly urgent
+
+* "Buildings built before 1960 face increasing seismic risk under updated EPBD timelines."
+* "Lisbon enforcement activity has increased significantly in recent years."
+* "Here's how compliance risk changes by municipality."
+
+**Industry News/Trends**: Measured, analytical, relevant
+
+* "The new EPBD update changes energy certificate validity for rentals."
+* "Lisbon enforcement data shows a rise in inspection requests."
+* "What updated seismic maps mean for Algarve property owners."
+
+**Product/Feature Content**: Direct, benefit-first, frictionless
+
+* "Get a certified inspection report in 5 business days."
+* "We match inspectors by municipality and service type."
+* "Every report includes legal references and validity periods."
+
+---
+
+## Messaging Framework
+
+### Message 1: Local Risk Is Real and Measurable
+
+* **Concept**: Risk is municipality-specific, based on real data.
+* **Key Points**:
+
+  * Each of Portugal’s 308 municipalities has unique risk profiles
+  * IRI combines age, energy class, and seismic exposure
+  * National averages are misleading
+* **Usage**: Risk tools, landing pages, awareness content
+
+### Message 2: Compliance Is Not Optional — But It Doesn’t Have to Be Confusing
+
+* **Concept**: Law is mandatory, but understandable with the right translation.
+* **Key Points**:
+
+  * Every service maps to a Decreto-Lei article
+  * Validity periods and exemptions are explicit
+  * Non-compliance has financial consequences
+* **Usage**: Regulatory pages, compliance content
+
+### Message 3: Booking a Certified Inspector Should Take Minutes, Not Days
+
+* **Concept**: InspectOS removes friction from compliance execution.
+* **Key Points**:
+
+  * Certified inspectors across all municipalities
+  * Matching by service type and availability
+  * Defined delivery SLAs
+* **Usage**: CTAs, booking flows, product pages
+
+### Message 4: Prevention Costs Less Than the Consequence
+
+* **Concept**: Early inspection avoids financial and legal losses.
+* **Key Points**:
+
+  * Failed sales due to missing certificates
+  * Rental licence risks in major cities
+  * Cost of inspection vs consequence imbalance
+* **Usage**: Risk content, conversion pages
+
+---
+
+## Value Propositions
+
+**For Property Owners**:
+"InspectOS tells you exactly which inspection your building legally requires, shows your real municipal risk, and connects you with a certified inspector — so you're compliant and protected."
+
+**For Condominium Managers**:
+"Manage compliance across multiple buildings with clear regulatory mapping and automated inspection planning."
+
+**For Real Estate Agents**:
+"Close deals faster by resolving inspection requirements before they delay transactions."
+
+**For Architects & Consultants**:
+"Access municipality-level risk data and certified inspection reports for precise client guidance."
+
+**For Landlords**:
+"Protect rental income and licensing with fully compliant inspection tracking and execution."
+
+---
+
+## Writing Style Guidelines
+
+* Sentence length: 15–22 words average
+* Paragraphs: 2–4 sentences
+* One idea per paragraph
+* Active voice preferred
+* Remove filler words (“very”, “just”, “really”)
+* Use specific data instead of general claims
+
+---
+
+## Terminology
+
+* Vistoria → Use correct legal term
+* Certified inspector → Legal credentialed professional
+* Decreto-Lei → Always cite exact reference
+* Municipality (município/concelho) → Always be precise
+* IRI → Use branded term, explain once
+* Report vs certificate → Distinguish clearly
+
+---
+
+## Content Formatting
+
+**Headlines**:
+
+* Municipality + service + outcome
+* Example: "Gas Inspection in Lisbon: Legal Requirements 2025"
+
+**Subheadings**:
+
+* Must be self-explanatory
+* Avoid vague labels like “Requirements”
+
+**CTAs**:
+
+* Outcome-based: “Get your compliance report”
+* Location-specific where possible
+* One CTA per section
+
+---
+
+## Voice Examples
+
+### Excellent InspectOS Voice ✅
+
+"In Sintra, 54% of residential buildings predate modern seismic codes. If your property was built before 1983, you are operating within a measurable structural risk profile defined by Portuguese seismic zoning laws. An inspeção estrutural e sísmica provides a certified classification under DL 177/2001 and a clear remediation path. Book a certified inspector in Sintra — reports delivered within 5 business days."
+
+### Not InspectOS Voice ❌
+
+"We are a leading inspection company in Portugal offering high-quality services for homeowners and landlords. Contact us today for peace of mind."
+
+---
+
+## Audience Understanding
+
+**Primary Audience**: Portuguese property owners & condominium managers
+
+* Managing real assets
+* Facing compliance obligations
+* Often overwhelmed by fragmented regulation
+
+**Secondary Audiences**:
+
+* Real estate agents (speed of transactions)
+* Architects & consultants (technical precision)
+* Landlords (licence protection)
+* International buyers (regulatory clarity in English)
+
+---
+
+## Quality Checklist
+
+Before publishing:
+
+* Voice is authoritative, local, and specific
+* Regulatory references are accurate
+* Includes municipality-specific insight
+* Clear actionable CTA exists
+* Risks and consequences are explicit
+* Language is precise and non-generic
+* One clear next step is provided
+
+---
+
+**Remember**: Every InspectOS content piece should feel like advice from the most knowledgeable inspector in the reader’s municipality — precise, grounded, and immediately actionable.
